@@ -1,7 +1,9 @@
+import java.util.Scanner;
 
 public class NestedLoops {
 
 	public static void main(String[] args) {
+		Scanner in = new Scanner(System.in);
 		// TODO Auto-generated method stub
 //		Read in 2 numbers
 //		Create a multiplication table based on those.
@@ -12,7 +14,26 @@ public class NestedLoops {
 //		4	8	12	16	20	24
 //		5	10	15	20	25	30
 //		6	12	18	24	30	36
+		System.out.println("What is the first number?");
+		int num1 = in.nextInt();
+		in.nextLine();
+		System.out.println("What is the second number? (must be higher than first number)");
+		int num2 = in.nextInt();
+		if (num1 > num2) {
+			System.out.println("The numbers are invalid, input a number greater than the first one");
+			num2 = in.nextInt();
+		}
+		String output = "x";
+		for (int y = num1; y <= num2; y++) {
+			int x = 0;
+			x++;
+			for (int i = num1; i <= num2; i+=x) {
+				output += "  " + i;
+			}
+			output+="\n";
+		}
 
+		System.out.println(output);
 	}
 
 }
