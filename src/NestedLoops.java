@@ -25,12 +25,12 @@ public class NestedLoops {
 		}
 		String output = "x";
 		for (int y = num1; y <= num2; y++) {
-			int x = 0;
-			x++;
-			for (int i = num1; i <= num2; i+=x) {
-				output += "  " + i;
+			for (int i = 1; i <(num2-num1); i++) {
+				output += "  " + i*y;
 			}
-			output+="\n";
+			
+			output+=y+"\n";
+			
 		}
 
 		System.out.println(output);

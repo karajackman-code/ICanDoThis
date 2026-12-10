@@ -14,17 +14,15 @@ public class ArraysPractice {
 
 		System.out.println("Choose a size for the array");
 		int size=in.nextInt();
+		in.nextLine();
 		double [] array= new double[size];
 		for (int i=0;i<array.length;i++) {
-			array [i]=(double)(Math.random()*100.001);
-			array[i]*=100;
-			array[i]=Math.round(array[i]);
-			array[i]/=100;
+			System.out.println("Input value (max two decimals):");
+			array [i]=in.nextDouble();
 		}
-		double min=101;
+		double min=999999999;
 		double max=-1;
 		double avg=0;
-		System.out.println("Values:");
 		for (int j=0;j<array.length;j++) {
 			if (array[j]>max) {
 				max=array[j];
@@ -32,7 +30,6 @@ public class ArraysPractice {
 				min=array[j];
 			}
 			avg += array[j];
-			System.out.println(array[j]);
 		}
 		avg/=array.length;
 		avg*=100;
