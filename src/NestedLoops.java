@@ -23,14 +23,19 @@ public class NestedLoops {
 			System.out.println("The numbers are invalid, input a number greater than the first one");
 			num2 = in.nextInt();
 		}
-		String output = "x";
+		String output = "x \t";
+		for (int j = num1; j <= num2; j++) {
+			output += j + "\t";
+		}
+		output += "\n";
 		for (int y = num1; y <= num2; y++) {
-			for (int i = 1; i <(num2-num1); i++) {
-				output += "  " + i*y;
+			output+=y;
+			for (int i = num1; i <= num2; i++) {
+				output += i * y + "\t";
 			}
-			
-			output+=y+"\n";
-			
+
+			output +="\n";
+
 		}
 
 		System.out.println(output);
